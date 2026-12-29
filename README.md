@@ -1,4 +1,4 @@
-# Hi, I'm Andraž Cigoj
+# Hi, I'm Andraž
 
 I'm a solo student developer from Slovenia, building software around specific problems.
 
